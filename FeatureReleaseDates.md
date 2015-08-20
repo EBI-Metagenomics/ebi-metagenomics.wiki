@@ -5,5 +5,5 @@
 |Beta Website    |                  |          |
 |Official release |                  |          |
 |Data visualisation tools on the analysis pages |                  |          |
-|Comparison Tool |                  |          |
-|Biome search feature | 13/08/2015 | Allows the exploration of projects by biome |
+| Comparison Tool (Beta) | 09/05/2014 | Allows to compare functional analysis results |
+| Biome search feature | 13/08/2015 | Allows the exploration of projects by biome |

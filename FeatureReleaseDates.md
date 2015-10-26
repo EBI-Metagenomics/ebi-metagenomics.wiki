@@ -1,5 +1,7 @@
 # Release and feature release dates #
 
+[List of feature releases](https://github.com/ProteinsWebTeam/ebi-metagenomics/releases)
+
 | **Release of** | **Release date** | **Desc** |
 |:---------------|:-----------------|:---------|
 |Beta Website    |                  |          |

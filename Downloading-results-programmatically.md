@@ -20,7 +20,7 @@ The template to build the root URL is:
 `https://www.ebi.ac.uk/metagenomics/projects/{project_id}/samples/{sample_id}/runs/{run_id}/results/versions/{version_number}`
 
 e.g.
-https://www.ebi.ac.uk/metagenomics/projects/ERP001736/samples/ERS477979/runs/ERR164409/results/versions/2.0
+`https://www.ebi.ac.uk/metagenomics/projects/ERP001736/samples/ERS477979/runs/ERR164409/results/versions/2.0`
 
 3. Now iterate over the different result file domains (sequences or function) and result files
 
@@ -42,9 +42,21 @@ Values for the different domains are:
 
 
 e.g.
-https://www.ebi.ac.uk/metagenomics/projects/ERP001736/samples/ERS477979/runs/ERR164409/results/versions/2.0/sequences/ProcessedReads
+`https://www.ebi.ac.uk/metagenomics/projects/ERP001736/samples/ERS477979/runs/ERR164409/results/versions/2.0/sequences/ProcessedReads`
 
-3.1
+3a) For each result file get the number of chunks
+
+e.g.
+`https://www.ebi.ac.uk/metagenomics/projects/ERP001736/samples/ERS477979/runs/ERR315858/results/versions/2.0/sequences/ProcessedReads/chunks`
+
+
+3b) Iterate over the number of chunks and download the result files using wget for instance
+
+`//Pseudo code`
+        `for i in $( chunkSize); do`
+            `wget -O SRR029687_processedReads_$i.fasta https://www.ebi.ac.uk/metagenomics/projects/ERP001736/samples/ERS477979/runs/ERR315858/results/versions/2.0/sequences/ProcessedReads/chunks/$i`
+        `done`
+
 
 
 

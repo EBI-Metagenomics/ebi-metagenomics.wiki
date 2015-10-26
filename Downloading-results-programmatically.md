@@ -22,7 +22,7 @@ The template to build the root URL is:
 e.g.
 `https://www.ebi.ac.uk/metagenomics/projects/ERP001736/samples/ERS477979/runs/ERR164409/results/versions/2.0`
 
-3) Now iterate over the different result file domains (sequences or function) and result files
+3) Now iterate over the different result file domains (sequences or function) and result file names
 
 `https://www.ebi.ac.uk/metagenomics/projects/{project_id}/samples/{sample_id}/runs/{run_id}/results/versions/{version_number}/{domain}/{result_file}`
 

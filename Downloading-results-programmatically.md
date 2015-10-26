@@ -28,8 +28,17 @@ https://www.ebi.ac.uk/metagenomics/projects/ERP001736/samples/ERS477979/runs/ERR
 
 Values for the different domains are:
 
-* sequences
-* function
+| **Domain** | **Result file name** |
+|:---------------|:-----------------|
+|sequences|ProcessedReads|
+||ReadsWithPredictedCDS|
+||ReadsWithMatches|
+||ReadsWithoutMatches|
+||PredictedCDS|
+||PredictedORFWithoutAnnotation|
+||PredicatedCDSWithoutAnnotation|
+|---------------|-----------------|
+|function|InterProScan|
 
 
 e.g.

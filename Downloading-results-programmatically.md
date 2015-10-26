@@ -1,0 +1,43 @@
+## Intro
+Until we do have a proper REST API in place user would have to use **wget** to programmatically download all results from a project.
+
+This will only work for public projects.
+
+Results are attached to the run level.
+
+## Procedure
+
+1. Get mappings between project, sample and run accessions. You can get those mappings from the project page (e.g. https://www.ebi.ac.uk/metagenomics/projects/ERP001736). It is very likely that we will provide an export function for this in the near future.
+
+* ERP001736,ERS477979,ERR164409
+* ERP001736,ERS477979,ERR315858
+* ERP001736,ERS477979,ERR315861
+
+2. Iterate over each mapping line and build the root URL to access results for each individual run. Make sure you set the right version number (you can get that information from the project page).
+
+The template to build the root URL is:
+
+`https://www.ebi.ac.uk/metagenomics/projects/{project_id}/samples/{sample_id}/runs/{run_id}/results/versions/{version_number}`
+
+e.g.
+https://www.ebi.ac.uk/metagenomics/projects/ERP001736/samples/ERS477979/runs/ERR164409/results/versions/2.0
+
+3. Now iterate over the different result file domains (sequences or function) and result files
+
+`https://www.ebi.ac.uk/metagenomics/projects/{project_id}/samples/{sample_id}/runs/{run_id}/results/versions/{version_number}/{domain}/{result_file}`
+
+Values for the different domains are:
+
+* sequences
+* function
+
+
+e.g.
+https://www.ebi.ac.uk/metagenomics/projects/ERP001736/samples/ERS477979/runs/ERR164409/results/versions/2.0/sequences/ProcessedReads
+
+3.1
+
+
+
+
+

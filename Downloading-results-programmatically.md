@@ -16,3 +16,6 @@ Results are attached to the run level.
 2) Iterate over each mapping line and build the root URL to access results for each individual run. Make sure you set the right version number (you can get that information from the project page).
 
 A Python implementation of the procedure, written in Python 2, can be found [here](https://github.com/ProteinsWebTeam/ebi-metagenomics/blob/master/memi/memi-web/developers/python/mgportal_bulk_download.py).
+
+How to run the program:
+./mgportal_bulk_download.py -i {input-file-path} -o {output-directory} -v {1.0,2.0} -t {InterProScan, ProcessedReads, ReadsWithPredictedCDS, ReadsWithMatches, ReadsWithoutMatches, PredictedCDS, PredicatedCDSWithoutAnnotation, PredictedORFWithoutAnnotation}

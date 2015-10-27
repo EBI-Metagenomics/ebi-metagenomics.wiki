@@ -9,11 +9,13 @@ Results are attached to the run level.
 
 1) Get mappings between project, sample and run accessions. You can get those mappings from the project page (e.g. https://www.ebi.ac.uk/metagenomics/projects/ERP001736). It is very likely that we will provide an export function for this in the near future.
 
-* ERP001736,ERS477979,ERR164409
-* ERP001736,ERS477979,ERR315858
-* ERP001736,ERS477979,ERR315861
+* ERP001736\tERS477979\tERR164409
+* ERP001736\tERS477979\tERR315858
+* ERP001736\tERS477979\tERR315861
 
 2) Iterate over each mapping line and build the root URL to access results for each individual run. Make sure you set the right version number (you can get that information from the project page).
+
+`https://www.ebi.ac.uk/metagenomics/projects/{project_id}/samples/{sample_id}/runs/{run_id}/results/versions/{version_number}/{domain}/{result_file}`
 
 A Python implementation of the procedure, written in Python 2, can be found [here](https://github.com/ProteinsWebTeam/ebi-metagenomics/blob/master/memi/memi-web/developers/python/mgportal_bulk_download.py).
 

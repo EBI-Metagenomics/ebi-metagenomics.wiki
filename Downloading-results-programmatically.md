@@ -17,6 +17,20 @@ Results are attached to the run level.
 
 `https://www.ebi.ac.uk/metagenomics/projects/{project_id}/samples/{sample_id}/runs/{run_id}/results/versions/{version_number}/{domain}/{result_file}`
 
+Values for the different domains are:
+
+| **Domain** | **Result file name** |
+|:---------------|:-----------------|
+|sequences|ProcessedReads|
+||ReadsWithPredictedCDS|
+||ReadsWithMatches|
+||ReadsWithoutMatches|
+||PredictedCDS|
+||PredictedORFWithoutAnnotation|
+||PredicatedCDSWithoutAnnotation|
+|---------------|-----------------|
+|function|InterProScan|
+
 A Python implementation of the procedure, written in Python 2, can be found [here](https://github.com/ProteinsWebTeam/ebi-metagenomics/blob/master/memi/memi-web/developers/python/mgportal_bulk_download.py).
 
 How to run the program:

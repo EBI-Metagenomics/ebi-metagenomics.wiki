@@ -15,53 +15,5 @@ Results are attached to the run level.
 
 2) Iterate over each mapping line and build the root URL to access results for each individual run. Make sure you set the right version number (you can get that information from the project page).
 
-The template to build the root URL is:
-
-`https://www.ebi.ac.uk/metagenomics/projects/{project_id}/samples/{sample_id}/runs/{run_id}/results/versions/{version_number}`
-
-e.g.
-`https://www.ebi.ac.uk/metagenomics/projects/ERP001736/samples/ERS477979/runs/ERR164409/results/versions/2.0`
-
-3) Now iterate over the different result file domains (sequences or function) and result file names
-
-`https://www.ebi.ac.uk/metagenomics/projects/{project_id}/samples/{sample_id}/runs/{run_id}/results/versions/{version_number}/{domain}/{result_file}`
-
-Values for the different domains are:
-
-| **Domain** | **Result file name** |
-|:---------------|:-----------------|
-|sequences|ProcessedReads|
-||ReadsWithPredictedCDS|
-||ReadsWithMatches|
-||ReadsWithoutMatches|
-||PredictedCDS|
-||PredictedORFWithoutAnnotation|
-||PredicatedCDSWithoutAnnotation|
-|---------------|-----------------|
-|function|InterProScan|
-
-
-e.g.
-`https://www.ebi.ac.uk/metagenomics/projects/ERP001736/samples/ERS477979/runs/ERR164409/results/versions/2.0/sequences/ProcessedReads`
-
-3a) For each result file get the number of chunks
-
-e.g.
-`https://www.ebi.ac.uk/metagenomics/projects/ERP001736/samples/ERS477979/runs/ERR315858/results/versions/2.0/sequences/ProcessedReads/chunks`
-
-
-3b) Iterate over the number of chunks and download the result files using wget for instance
-
-`//Pseudo code`
-
-`for i in $( chunkSize); do`
-
-`wget -O ERR315858_processedReads_$i.fasta https://www.ebi.ac.uk/metagenomics/projects/ERP001736/samples/ERS477979/runs/ERR315858/results/versions/2.0/sequences/ProcessedReads/chunks/$i`
-
-`done`
-
-
-
-
-
-
+A Python (written in Python 2) implementation of the program can be found here:
+https://github.com/ProteinsWebTeam/ebi-metagenomics/blob/master/memi/memi-web/developers/python/mgportal_bulk_download.py

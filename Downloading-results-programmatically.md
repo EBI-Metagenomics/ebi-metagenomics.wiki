@@ -42,16 +42,16 @@ A Python implementation of the procedure, written in Python 2, can be found [her
 **usage instructions**:
 
 ```
- -i,--input_file                            Tab-separated file, which contains
-                                            the mapping between project,
-                                            sample and run.
- -o,--output_path                           Location of the output directory,
-                                            where the download files are stored.
- -v,--version                               Version of the pipeline used to
-                                            generate the results.
- -t,--file_type                             Possible file types are: InterProScan,
-                                            ProcessedReads, ReadsWithPredictedCDS,
-                                            ReadsWithMatches, ReadsWithoutMatches,
-                                            PredictedCDS, PredicatedCDSWithoutAnnotation,
-                                            PredictedORFWithoutAnnotation
+-i,--input_file                      Tab-separated file, which contains
+                                     the mapping between project,
+                                     sample and run.
+-o,--output_path                     Location of the output directory,
+                                     where the download files are stored.
+-v,--version                         Version of the pipeline used to
+                                     generate the results.
+-t,--file_type                       Possible file types are: InterProScan,
+                                     ProcessedReads, ReadsWithPredictedCDS,
+                                     ReadsWithMatches, ReadsWithoutMatches,
+                                     PredictedCDS, PredicatedCDSWithoutAnnotation,
+                                     PredictedORFWithoutAnnotation
 ```

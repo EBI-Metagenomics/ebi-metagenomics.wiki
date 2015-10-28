@@ -15,7 +15,8 @@ Downloable results are attached to the run level.
 
 2) Iterate over each mapping line and build the root URL to access results for each individual run. Make sure you set the right version number (you can get that information from the project page).
 
-**Root URL template:**</br>
+**Root URL template:**
+
 `https://www.ebi.ac.uk/metagenomics/projects/{project_id}/samples/{sample_id}/runs/{run_id}/results/versions/{version_number}/{domain}/{result_file}`
 
 Values for the different domains are:

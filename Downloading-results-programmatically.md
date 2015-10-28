@@ -42,7 +42,8 @@ A Python implementation of the procedure, written in Python 2, can be found [her
 **usage instructions**:
 
 ```
- -i,--input_file                            Tab-separated file, which contains the mapping between project,                                    sample and run.
+ -i,--input_file                            Tab-separated file, which contains the mapping between project,
+                                            sample and run.
  -b,--output-file-base <OUTPUT-FILE-BASE>   Optional, base output filename
                                             (relative or absolute path).
                                             Note that this option, the

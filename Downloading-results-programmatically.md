@@ -42,77 +42,16 @@ A Python implementation of the procedure, written in Python 2, can be found [her
 **usage instructions**:
 
 ```
- -i,--input_file                            Tab-separated file, which contains the mapping between project,
+ -i,--input_file                            Tab-separated file, which contains
+                                            the mapping between project,
                                             sample and run.
- -b,--output-file-base <OUTPUT-FILE-BASE>   Optional, base output filename
-                                            (relative or absolute path).
-                                            Note that this option, the
-                                            --output-dir (-d) option and
-                                            the --outfile (-o) option are
-                                            mutually exclusive.  The
-                                            appropriate file extension for
-                                            the output format(s) will be
-                                            appended automatically. By
-                                            default the input file
-                                            path/name will be used.
- -d,--output-dir <OUTPUT-DIR>               Optional, output directory.
-                                            Note that this option, the
-                                            --outfile (-o) option and the
-                                            --output-file-base (-b) option
-                                            are mutually exclusive. The
-                                            output filename(s) are the
-                                            same as the input filename,
-                                            with the appropriate file
-                                            extension(s) for the output
-                                            format(s) appended
-                                            automatically .
- -dp,--disable-precalc                      Optional.  Disables use of the
-                                            precalculated match lookup
-                                            service.  All match
-                                            calculations will be run
-                                            locally.
- -f,--formats <OUTPUT-FORMATS>              Optional, case-insensitive,
-                                            comma separated list of output
-                                            formats. Supported formats are
-                                            TSV, XML, GFF3, HTML and SVG.
-                                            Default for protein sequences
-                                            are TSV, XML and GFF3, or for
-                                            nucleotide sequences GFF3 and
-                                            XML.
- -goterms,--goterms                         Optional, switch on look up of
-                                            corresponding Gene Ontology
-                                            annotation (IMPLIES -iprlookup
-                                            option)
- -i,--input <INPUT-FILE-PATH>               Optional, path to fasta file
-                                            that should be loaded on
-                                            Master startup. Alternatively,
-                                            in CONVERT mode, the
-                                            InterProScan 5 XML file to
-                                            convert.
- -iprlookup,--iprlookup                     Switch on look up of
-                                            corresponding InterPro
-                                            annotation.
- -ms,--minsize <MINIMUM-SIZE>               Optional, minimum nucleotide
-                                            size of ORF to report. Will
-                                            only be considered if n is
-                                            specified as a sequence type.
-                                            Please be aware of the fact
-                                            that if you specify a too
-                                            short value it might be that
-                                            the analysis takes a very long
-                                            time!
- -o,--outfile <EXPLICIT_OUTPUT_FILENAME>    Optional explicit output file
-                                            name (relative or absolute
-                                            path).  Note that this option,
-                                            the --output-dir (-d) option
-                                            and the --output-file-base
-                                            (-b) option are mutually
-                                            exclusive. If this option is
-                                            given, you MUST specify a
-                                            single output format using the
-                                            -f option.  The output file
-                                            name will not be modified.
-                                            Note that specifying an output
-                                            file name using this option
-                                            OVERWRITES ANY EXISTING FILE.
+ -o,--output_path                           Location of the output directory,
+                                            where the download files are stored.
+ -v,--version                               Version of the pipeline used to
+                                            generate the results.
+ -t,--file_type                             Possible file types are: InterProScan,
+                                            ProcessedReads, ReadsWithPredictedCDS,
+                                            ReadsWithMatches, ReadsWithoutMatches,
+                                            PredictedCDS, PredicatedCDSWithoutAnnotation,
+                                            PredictedORFWithoutAnnotation
 ```

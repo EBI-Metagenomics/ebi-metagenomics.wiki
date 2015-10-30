@@ -1,5 +1,5 @@
 ## Intro
-Until we do have a proper REST API in place user would have to use external tool (e.g. **wget**) or script something together in Python for instance to programmatically download all results from a project.
+Until we do have a proper REST API in place user would have to use external tool (e.g. **wget**) to programmatically download all results files for a specific project (project bulk download).
 
 This will only work for public projects at the moment.
 

@@ -49,7 +49,7 @@ A Python implementation of the procedure, written in Python 2, can be found [her
                                      where the download files are stored.
 -v,--version                         Version of the pipeline used to
                                      generate the results.
--t,--file_type                       Possible file types are: InterProScan,
+-t,--file_type                       Supported file types are: InterProScan,
                                      ProcessedReads, ReadsWithPredictedCDS,
                                      ReadsWithMatches, ReadsWithoutMatches,
                                      PredictedCDS, PredicatedCDSWithoutAnnotation,

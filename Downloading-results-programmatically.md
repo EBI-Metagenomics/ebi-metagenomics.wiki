@@ -17,11 +17,11 @@ Downloable results are attached to the run level.
 
 **Root URL template:**
 
-`https://www.ebi.ac.uk/metagenomics/projects/{project_id}/samples/{sample_id}/runs/{run_id}/results/versions/{version_number}/{domain}/{result_file}`
+`https://www.ebi.ac.uk/metagenomics/projects/{project_id}/samples/{sample_id}/runs/{run_id}/results/versions/{version_number}/{domain}/{result_file_type}`
 
 Values for the different domains are:
 
-| **Domain** | **Result file name** |
+| **Domain** | **Result file type** |
 |:---------------|:-----------------|
 |sequences|ProcessedReads|
 ||ReadsWithPredictedCDS|

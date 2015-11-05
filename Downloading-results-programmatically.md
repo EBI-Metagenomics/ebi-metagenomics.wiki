@@ -32,8 +32,12 @@ Values for the different domains are:
 ||PredictedCDSWithoutAnnotation|
 |---------------|-----------------|
 |function|InterProScan|
+||GOAnnotations|
+||GOSlimAnnotations|
+|---------------|-----------------|
+|taxonomy|unsupported until further notice|
 
-A Python implementation of the procedure, written in Python 2, can be found [here](https://github.com/ProteinsWebTeam/ebi-metagenomics/blob/master/memi/memi-web/developers/python/mgportal_bulk_download.py). In its current implementation it does only works for un-chunked result files!
+A Python implementation (release candidate) of the procedure, written in Python 2, can be found [here (1.0-rc)](https://github.com/ProteinsWebTeam/ebi-metagenomics/blob/master/memi/memi-web/developers/python/mgportal_bulk_download.py).
 
 **How to run the program:**
 
@@ -44,14 +48,17 @@ A Python implementation of the procedure, written in Python 2, can be found [her
 ```
 -i,--input_file                      Tab-separated file, which contains
                                      the mapping between project,
-                                     sample and run.
+                                     sample and run. **MANDATORY**
 -o,--output_path                     Location of the output directory,
                                      where the download files are stored.
+                                     **MANDATORY**
 -v,--version                         Version of the pipeline used to
-                                     generate the results.
+                                     generate the results.**MANDATORY**
 -t,--file_type                       Supported file types are: InterProScan,
+                                     GOAnnotations, GOSlimAnnotations
                                      ProcessedReads, ReadsWithPredictedCDS,
                                      ReadsWithMatches, ReadsWithoutMatches,
                                      PredictedCDS, PredicatedCDSWithoutAnnotation,
-                                     PredictedORFWithoutAnnotation
+                                     PredictedORFWithoutAnnotation.**OPTIONAL**
+                                     Downloads all files if not provided. 
 ```

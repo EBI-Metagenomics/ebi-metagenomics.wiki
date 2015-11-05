@@ -41,7 +41,7 @@ Values for the different domains are:
 
 A Python implementation (release candidate) of the procedure, written in Python 2, can be found [here](https://github.com/ProteinsWebTeam/ebi-metagenomics/blob/master/memi/memi-web/developers/python/mgportal_bulk_download.py). Current version 1.0-rc
 
-### How to run the program:
+**How to run the program:**
 
 `python mgportal_bulk_download.py -i {input-file-path} -o {output-directory} -v {1.0,2.0} -t {InterProScan, ProcessedReads, ReadsWithPredictedCDS, ReadsWithMatches, ReadsWithoutMatches, PredictedCDS, PredicatedCDSWithoutAnnotation, PredictedORFWithoutAnnotation}`
 
@@ -65,5 +65,16 @@ A Python implementation (release candidate) of the procedure, written in Python 
                                      Downloads all files if not provided. 
 ```
 
-**Example commands**
-`python mgportal_bulk_download.py -i {input-file-path} -o {output-directory} -v {1.0,2.0} -t {InterProScan, ProcessedReads, ReadsWithPredictedCDS, ReadsWithMatches, ReadsWithoutMatches, PredictedCDS, PredicatedCDSWithoutAnnotation, PredictedORFWithoutAnnotation}`
+**Examples**
+
+**1. Download all files types**
+
+`python mgportal_bulk_download.py -i bulk-download-input.tsv -o /home/{username}/temp -v 2.0`
+
+**2. Download specific files type,e.g. the InterProScan annotation file**
+
+`python mgportal_bulk_download.py -i bulk-download-input.tsv -o /home/{username}/temp -v 2.0 -t InterProScan`
+
+**3. Download a set of files types**
+
+`python mgportal_bulk_download.py -i bulk-download-input.tsv -o /home/{username}/temp -v 2.0 -t InterProScan,GOAnnotations,GOSlimAnnotations`

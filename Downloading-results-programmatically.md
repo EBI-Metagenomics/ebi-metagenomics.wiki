@@ -37,7 +37,7 @@ Values for the different domains are:
 |---------------|-----------------|
 |taxonomy|unsupported until further notice|
 
-A Python implementation (release candidate) of the procedure, written in Python 2, can be found [here (1.0-rc)](https://github.com/ProteinsWebTeam/ebi-metagenomics/blob/master/memi/memi-web/developers/python/mgportal_bulk_download.py).
+A Python implementation (release candidate) of the procedure, written in Python 2, can be found [here](https://github.com/ProteinsWebTeam/ebi-metagenomics/blob/master/memi/memi-web/developers/python/mgportal_bulk_download.py). version 1.0-rc
 
 **How to run the program:**
 

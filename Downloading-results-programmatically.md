@@ -29,7 +29,7 @@ Values for the different domains are:
 ||ReadsWithoutMatches|
 ||PredictedCDS|
 ||PredictedORFWithoutAnnotation|
-||PredicatedCDSWithoutAnnotation|
+||PredictedCDSWithoutAnnotation|
 |---------------|-----------------|
 |function|InterProScan|
 

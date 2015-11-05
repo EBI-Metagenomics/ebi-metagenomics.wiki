@@ -37,9 +37,11 @@ Values for the different domains are:
 |---------------|-----------------|
 |taxonomy|unsupported until further notice|
 
+## Implementation
+
 A Python implementation (release candidate) of the procedure, written in Python 2, can be found [here](https://github.com/ProteinsWebTeam/ebi-metagenomics/blob/master/memi/memi-web/developers/python/mgportal_bulk_download.py). Current version 1.0-rc
 
-**How to run the program:**
+### How to run the program:
 
 `python mgportal_bulk_download.py -i {input-file-path} -o {output-directory} -v {1.0,2.0} -t {InterProScan, ProcessedReads, ReadsWithPredictedCDS, ReadsWithMatches, ReadsWithoutMatches, PredictedCDS, PredicatedCDSWithoutAnnotation, PredictedORFWithoutAnnotation}`
 

@@ -27,7 +27,16 @@ Values for the different domains are:
 ||GOAnnotations|
 ||GOSlimAnnotations|
 |---------------|-----------------|
-|taxonomy|unsupported until further notice|
+|taxonomy|5S-rRNA-FASTA|
+||16S-rRNA-FASTA|
+||23S-rRNA-FASTA|
+
+||OTU-TSV|
+||OTU-BIOM (version 1 only)|
+||OTU-table-HDF5-BIOM|
+||OTU-table-JSON-BIOM|
+||NewickTree (version 1 only)|
+||NewickPrunedTree|
 
 ## Implementation
 

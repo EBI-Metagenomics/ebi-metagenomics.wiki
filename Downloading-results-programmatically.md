@@ -1,9 +1,7 @@
 ## Intro
-Until we do have a proper REST API in place user would have to use external tool (e.g. **wget**) to programmatically download all results files for a specific project (project bulk download).
+The EBI Metagenomics group provides a Python script for project bulk downloads. 
 
 This will only work for public projects at the moment.
-
-Downloable results are attached to the run level.
 
 ## Procedure
 

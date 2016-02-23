@@ -7,7 +7,7 @@ This will only work for public projects at the moment.
 
 The tool iterates over all project samples and runs and builds the root URL to access results for each individual run. Make sure you set the right version number (you can get that information from the project page, https://www.ebi.ac.uk/metagenomics/).
 
-**Root URL template:**
+**URL template:**
 
 `https://www.ebi.ac.uk/metagenomics/projects/{project_id}/samples/{sample_id}/runs/{run_id}/results/versions/{version_number}/{domain}/{result_file_type}`
 

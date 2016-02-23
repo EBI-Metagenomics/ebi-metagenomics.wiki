@@ -5,13 +5,7 @@ This will only work for public projects at the moment.
 
 ## Procedure
 
-1) Get mappings between project, sample and run accessions. You can get those mappings from the project page (e.g. https://www.ebi.ac.uk/metagenomics/projects/ERP001736). It is very likely that we will provide an export function for this in the near future.
-
-* ERP001736\tERS477979\tERR164409
-* ERP001736\tERS477979\tERR315858
-* ERP001736\tERS477979\tERR315861
-
-2) Iterate over each mapping line and build the root URL to access results for each individual run. Make sure you set the right version number (you can get that information from the project page).
+The tool iterates over all project samples and runs and builds the root URL to access results for each individual run. Make sure you set the right version number (you can get that information from the project page).
 
 **Root URL template:**
 

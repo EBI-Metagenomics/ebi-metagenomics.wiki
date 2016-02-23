@@ -48,9 +48,10 @@ A Python implementation (release candidate) of the procedure, written in Python 
 **usage instructions**:
 
 ```
--i,--input_file                      Tab-separated file, which contains
-                                     the mapping between project,
-                                     sample and run. **MANDATORY**
+-p,--project_id                      Project accession (e.g. ERP001736, SRP000319)
+                                     from a project which is publicly available on the
+                                     EBI Metagenomics website (https://www.ebi.ac.uk/metagenomics/projects).
+                                     **MANDATORY**
 -o,--output_path                     Location of the output directory,
                                      where the download files are stored.
                                      **MANDATORY**

@@ -49,8 +49,9 @@ A Python implementation (release candidate) of the procedure, written in Python 
 
 ```
 -p,--project_id                      Project accession (e.g. ERP001736, SRP000319)
-                                     from a project which is publicly available on the
-                                     EBI Metagenomics website (https://www.ebi.ac.uk/metagenomics/projects).
+                                     from a project which is publicly available
+                                     on the EBI Metagenomics website
+                                     (https://www.ebi.ac.uk/metagenomics/projects).
                                      **MANDATORY**
 -o,--output_path                     Location of the output directory,
                                      where the download files are stored.
@@ -70,12 +71,24 @@ A Python implementation (release candidate) of the procedure, written in Python 
 
 **1. Download all files types**
 
-`python mgportal_bulk_download.py -i bulk-download-input.tsv -o /home/{username}/temp -v 2.0`
+`python mgportal_bulk_download.py -p ERP001736 -o /home/{username}/temp -v 2.0`
 
-**2. Download specific files type,e.g. the InterProScan annotation file**
+**2. Download all taxonomic results**
 
-`python mgportal_bulk_download.py -i bulk-download-input.tsv -o /home/{username}/temp -v 2.0 -t InterProScan`
+`python mgportal_bulk_download.py -p ERP001736 -o /home/{username}/temp -v 2.0 -t AllTaxonomy`
 
-**3. Download a set of files types**
+**3. Download all functional results**
 
-`python mgportal_bulk_download.py -i bulk-download-input.tsv -o /home/{username}/temp -v 2.0 -t InterProScan,GOAnnotations,GOSlimAnnotations`
+`python mgportal_bulk_download.py -p ERP001736 -o /home/{username}/temp -v 2.0 -t AllFunction`
+
+**4. Download all sequence data**
+
+`python mgportal_bulk_download.py -p ERP001736 -o /home/{username}/temp -v 2.0 -t AllSequences`
+
+**5. Download specific files type,e.g. the InterProScan annotation file**
+
+`python mgportal_bulk_download.py -p ERP001736 -o /home/{username}/temp -v 2.0 -t InterProScan`
+
+**6. Download a set of files types**
+
+`python mgportal_bulk_download.py -p ERP001736 -o /home/{username}/temp -v 2.0 -t InterProScan,GOAnnotations,GOSlimAnnotations`

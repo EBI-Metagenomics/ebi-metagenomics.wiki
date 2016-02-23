@@ -5,7 +5,7 @@ This will only work for public projects at the moment.
 
 ## Procedure
 
-The tool iterates over all project samples and runs and builds the root URL to access results for each individual run. Make sure you set the right version number (you can get that information from the project page).
+The tool iterates over all project samples and runs and builds the root URL to access results for each individual run. Make sure you set the right version number (you can get that information from the project page, https://www.ebi.ac.uk/metagenomics/).
 
 **Root URL template:**
 

@@ -54,7 +54,7 @@ A Python implementation (release candidate) of the procedure, written in Python 
                                      (https://www.ebi.ac.uk/metagenomics/projects).
                                      **MANDATORY**
 -o,--output_path                     Location of the output directory,
-                                     where the download files are stored.
+                                     where the downloadable files get stored.
                                      **MANDATORY**
 -v,--version                         Version of the pipeline used to
                                      generate the results.**MANDATORY**

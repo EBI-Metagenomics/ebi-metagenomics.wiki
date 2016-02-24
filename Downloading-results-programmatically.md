@@ -48,6 +48,12 @@ A Python implementation (release candidate) of the procedure, written in Python 
 **usage instructions**:
 
 ```
+usage: mgportal_bulk_download.py [-h] -p PROJECT_ID -o OUTPUT_PATH -v VERSION
+                                 [-t FILE_TYPE]
+
+MGPortal bulk download tool.
+
+optional arguments:
 -h, --help                           show this help message and exit
 -p,--project_id                      Project accession (e.g. ERP001736, SRP000319)
                                      from a project which is publicly available

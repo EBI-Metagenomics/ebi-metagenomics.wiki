@@ -53,7 +53,7 @@ usage: mgportal_bulk_download.py [-h] -p PROJECT_ID -o OUTPUT_PATH -v VERSION
 
 MGPortal bulk download tool.
 
-optional arguments:
+mandatory and optional arguments:
 -h, --help                           show this help message and exit
 -p,--project_id                      Project accession (e.g. ERP001736, SRP000319)
                                      from a project which is publicly available

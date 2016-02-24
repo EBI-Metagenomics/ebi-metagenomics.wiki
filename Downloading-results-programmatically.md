@@ -48,6 +48,7 @@ A Python implementation (release candidate) of the procedure, written in Python 
 **usage instructions**:
 
 ```
+-h, --help                           show this help message and exit
 -p,--project_id                      Project accession (e.g. ERP001736, SRP000319)
                                      from a project which is publicly available
                                      on the EBI Metagenomics website
@@ -57,14 +58,23 @@ A Python implementation (release candidate) of the procedure, written in Python 
                                      where the downloadable files get stored.
                                      **MANDATORY**
 -v,--version                         Version of the pipeline used to
-                                     generate the results.**MANDATORY**
--t,--file_type                       Supported file types are: InterProScan,
-                                     GOAnnotations, GOSlimAnnotations
+                                     generate the results.
+                                     **MANDATORY**
+-t,--file_type                       Supported file types are:
+                                     AllFunction, AllTaxonomy, AllSequences
+                                     OR a comma-separated list of
+                                     supported file types:
                                      ProcessedReads, ReadsWithPredictedCDS,
                                      ReadsWithMatches, ReadsWithoutMatches,
-                                     PredictedCDS, PredicatedCDSWithoutAnnotation,
-                                     PredictedORFWithoutAnnotation.**OPTIONAL**
-                                     Downloads all files if not provided. 
+                                     PredictedCDS, PredictedCDSWithoutAnnotation,
+                                     PredictedORFWithoutAnnotation, InterProScan,
+                                     GOAnnotations, GOSlimAnnotations, 5S-rRNA-FASTA,
+                                     16S-rRNA-FASTA, 23S-rRNA-FASTA,
+                                     OTU-TSV, OTU-BIOM, OTU-table-HDF5-BIOM,
+                                     OTU-table-JSON-BIOM, NewickTree,
+                                     NewickPrunedTree OR a single file type.
+                                     **OPTIONAL**
+                                     Downloads all file types if not provided. 
 ```
 
 **Examples**

@@ -9,3 +9,4 @@
 |Data visualisation tools on the analysis pages |                  |          |
 | Comparison Tool (Beta) | 09/05/2014 | Allows to compare functional analysis results |
 | Biome search feature | 13/08/2015 | Allows the exploration of projects by biome |
+| MySQL migration | 25/05/2016 | Migrated from Oracle to MySQL database |

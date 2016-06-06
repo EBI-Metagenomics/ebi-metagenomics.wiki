@@ -9,5 +9,5 @@
 |Data visualisation tools on the analysis pages |                  |          |
 | Comparison Tool (Beta) | 09/05/2014 | Allows to compare functional analysis results |
 | Biome search feature | 13/08/2015 | Allows the exploration of projects by biome |
-| [EB-eye sample search](https://www.ebi.ac.uk/metagenomics/search) | 13/08/2015 | Scalable text search engine provided by EBI's web production team |
+| [EB-eye sample search](https://www.ebi.ac.uk/metagenomics/search) | May 2016 | Scalable text search engine provided by EBI's web production team |
 | MySQL migration | 25/05/2016 | Migrated from Oracle to MySQL database |

@@ -11,4 +11,4 @@
 | Biome search feature | 13/08/2015 | Allows the exploration of projects by biome |
 | [EB-eye sample search](https://www.ebi.ac.uk/metagenomics/search) | May 2016 | Scalable text search engine provided by EBI's web production team |
 | MySQL migration | 25/05/2016 | Migrated from Oracle to MySQL database |
-| Release of the biome table | 14/06/2016 | Migrated from Oracle to MySQL database |
+| [Release of the biome table](https://www.ebi.ac.uk/metagenomics/biomes) | 14/06/2016 | The table lists all biomes in EMG including the number of projects |

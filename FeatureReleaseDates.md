@@ -14,3 +14,4 @@
 | [Release of the biome table](https://www.ebi.ac.uk/metagenomics/biomes) | 14/06/2016 | The table lists all biomes in EMG including the number of projects |
 | [Added links to Europe PMC](https://www.ebi.ac.uk/metagenomics/projects/ERP001736) | 20/06/2016 | Added links to Europe PMC |
 | [Released pipeline version 3.0](https://www.ebi.ac.uk/metagenomics/pipelines) | 30/06/2016 | Rolled out another major release |
+| [Released numerical search facets](https://www.ebi.ac.uk/metagenomics/search) | Sept 2016 | n/a |

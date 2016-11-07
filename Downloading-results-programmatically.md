@@ -75,7 +75,8 @@ mandatory and optional arguments:
                                      ProcessedReads, ReadsWithPredictedCDS,
                                      ReadsWithMatches, ReadsWithoutMatches,
                                      PredictedCDS, PredictedCDSWithoutAnnotation,
-                                     PredictedORFWithoutAnnotation, InterProScan,
+                                     PredictedORFWithoutAnnotation, ncRNA-tRNA-FASTA
+                                     PredictedCDSWithAnnotation, InterProScan,
                                      GOAnnotations, GOSlimAnnotations, 5S-rRNA-FASTA,
                                      16S-rRNA-FASTA, 23S-rRNA-FASTA,
                                      OTU-TSV, OTU-BIOM, OTU-table-HDF5-BIOM,

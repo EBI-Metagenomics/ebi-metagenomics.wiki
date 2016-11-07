@@ -24,11 +24,11 @@ Values for the different domains are:
 ||PredictedCDSWithoutAnnotation|Predicted CDS without annotation|>=1.0|
 ||PredictedORFWithoutAnnotation|Predicted ORF without annotation|>=1.0|
 ||ncRNA-tRNA-FASTA|Predicted tRNAs|>=3.0|
-|---------------|---------------|---------------|---------------|
+|--------|--------|--------|--------|
 |function|InterProScan|InterPro matches|>=1.0|
 ||GOAnnotations|Complete GO annotation|>=1.0|
 ||GOSlimAnnotations|GO slim annotation|>=1.0|
-|---------------|---------------|---------------|---------------|
+|--------|--------|--------|--------|
 |taxonomy|5S-rRNA-FASTA|Reads encoding 5S rRNA|>=1.0|
 ||16S-rRNA-FASTA|Reads encoding 16S rRNA|>=1.0|
 ||23S-rRNA-FASTA|Reads encoding 23S rRNA|>=1.0|

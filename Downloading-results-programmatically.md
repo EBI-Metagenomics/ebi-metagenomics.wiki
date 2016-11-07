@@ -29,15 +29,15 @@ Values for the different domains are:
 ||GOAnnotations|Complete GO annotation|>=1.0|
 ||GOSlimAnnotations|GO slim annotation|>=1.0|
 |---------------|-----------------|-----------------|-----------------|
-|taxonomy|5S-rRNA-FASTA|Reads encoding 5S rRNA||
-||16S-rRNA-FASTA|Reads encoding 16S rRNA||
-||23S-rRNA-FASTA|Reads encoding 23S rRNA||
-||OTU-TSV|OTUs, reads and taxonomic assignments in TSV format||
-||OTU-BIOM (version 1 only)|
-||OTU-table-HDF5-BIOM|OTUs, reads and taxonomic assignments in HDF5 format||
-||OTU-table-JSON-BIOM|OTUs, reads and taxonomic assignments in JSON format||
-||NewickTree (version 1 only)|Phylogenetic tree||
-||NewickPrunedTree|Phylogenetic tree||
+|taxonomy|5S-rRNA-FASTA|Reads encoding 5S rRNA|>=1.0|
+||16S-rRNA-FASTA|Reads encoding 16S rRNA|>=1.0|
+||23S-rRNA-FASTA|Reads encoding 23S rRNA|>=1.0|
+||OTU-TSV|OTUs, reads and taxonomic assignments in TSV format|>=1.0|
+||OTU-BIOM|OTUs, reads and taxonomic assignments|1.0|
+||OTU-table-HDF5-BIOM|OTUs, reads and taxonomic assignments in HDF5 format|>=1.0|
+||OTU-table-JSON-BIOM|OTUs, reads and taxonomic assignments in JSON format|>=1.0|
+||NewickTree|Phylogenetic tree|1.0|
+||NewickPrunedTree|Phylogenetic tree|>=2.0|
 
 ## Implementation
 

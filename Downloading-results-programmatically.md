@@ -20,8 +20,10 @@ Values for the different domains are:
 ||ReadsWithMatches|
 ||ReadsWithoutMatches|
 ||PredictedCDS|
+||PredictedCDSWithAnnotation|
 ||PredictedORFWithoutAnnotation|
 ||PredictedCDSWithoutAnnotation|
+||ncRNA-tRNA-FASTA|
 |---------------|-----------------|
 |function|InterProScan|
 ||GOAnnotations|
@@ -39,7 +41,7 @@ Values for the different domains are:
 
 ## Implementation
 
-A Python implementation (release candidate) of the procedure, written in Python 2, can be found [here](https://github.com/ProteinsWebTeam/ebi-metagenomics/blob/master/memi/memi-web/developers/python/mgportal_bulk_download.py). Current version 1.0-rc2.
+A Python implementation (release candidate) of the procedure, written in Python 2, can be found [here](https://github.com/ProteinsWebTeam/ebi-metagenomics/blob/master/memi/memi-web/developers/python/mgportal_bulk_download.py). Current version 1.1.
 
 **How to run the program:**
 

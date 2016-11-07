@@ -13,17 +13,17 @@ The tool iterates over all project samples and runs and builds the root URL to a
 
 Values for the different domains are:
 
-| **Domain** | **Result file type** |
+| **Domain** | **Result file type** | **Description** | **Supported versions** |
 |:---------------|:-----------------|
-|sequences|ProcessedReads|
-||ReadsWithPredictedCDS|
-||ReadsWithMatches|
-||ReadsWithoutMatches|
-||PredictedCDS|
-||PredictedCDSWithAnnotation|
-||PredictedORFWithoutAnnotation|
-||PredictedCDSWithoutAnnotation|
-||ncRNA-tRNA-FASTA|
+|sequences|ProcessedReads|Processed nucleotide reads|>=1.0|
+||ReadsWithPredictedCDS|Processed reads with pCDS|>=1.0|
+||ReadsWithMatches|Processed reads with annotation|>=1.0|
+||ReadsWithoutMatches|Processed reads without annotation|>=1.0|
+||PredictedCDS|All predicated CDS|<=2.0|
+||PredictedCDSWithAnnotation|Predicted CDS with annotation|>=3.0|
+||PredictedCDSWithoutAnnotation|Predicted CDS without annotation|>=1.0|
+||PredictedORFWithoutAnnotation|Predicted ORF without annotation|>=1.0|
+||ncRNA-tRNA-FASTA|Predicted tRNAs|>=3.0|
 |---------------|-----------------|
 |function|InterProScan|
 ||GOAnnotations|

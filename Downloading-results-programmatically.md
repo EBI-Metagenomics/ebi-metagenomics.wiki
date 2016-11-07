@@ -25,9 +25,9 @@ Values for the different domains are:
 ||PredictedORFWithoutAnnotation|Predicted ORF without annotation|>=1.0|
 ||ncRNA-tRNA-FASTA|Predicted tRNAs|>=3.0|
 |---------------|-----------------|-----------------|-----------------|
-|function|InterProScan|
-||GOAnnotations|
-||GOSlimAnnotations|
+|function|InterProScan|InterPro matches|>=1.0|
+||GOAnnotations|Complete GO annotation|>=1.0|
+||GOSlimAnnotations|GO slim annotation|>=1.0|
 |---------------|-----------------|
 |taxonomy|5S-rRNA-FASTA|
 ||16S-rRNA-FASTA|

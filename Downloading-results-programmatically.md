@@ -28,16 +28,16 @@ Values for the different domains are:
 |function|InterProScan|InterPro matches|>=1.0|
 ||GOAnnotations|Complete GO annotation|>=1.0|
 ||GOSlimAnnotations|GO slim annotation|>=1.0|
-|---------------|-----------------|
-|taxonomy|5S-rRNA-FASTA|
-||16S-rRNA-FASTA|
-||23S-rRNA-FASTA|
-||OTU-TSV|
+|---------------|-----------------|-----------------|-----------------|
+|taxonomy|5S-rRNA-FASTA|Reads encoding 5S rRNA||
+||16S-rRNA-FASTA|Reads encoding 16S rRNA||
+||23S-rRNA-FASTA|Reads encoding 23S rRNA||
+||OTU-TSV|OTUs, reads and taxonomic assignments in TSV format||
 ||OTU-BIOM (version 1 only)|
-||OTU-table-HDF5-BIOM|
-||OTU-table-JSON-BIOM|
-||NewickTree (version 1 only)|
-||NewickPrunedTree|
+||OTU-table-HDF5-BIOM|OTUs, reads and taxonomic assignments in HDF5 format||
+||OTU-table-JSON-BIOM|OTUs, reads and taxonomic assignments in JSON format||
+||NewickTree (version 1 only)|Phylogenetic tree||
+||NewickPrunedTree|Phylogenetic tree||
 
 ## Implementation
 

@@ -16,4 +16,4 @@
 | [Released pipeline version 3.0](https://www.ebi.ac.uk/metagenomics/pipelines) | 30/06/2016 | Rolled out another major release |          |
 | [Released numerical search facets (Run tab)](https://www.ebi.ac.uk/metagenomics/search) | Sept 2016 | n/a |          |
 | Released tRNAs on the download section for version 3 analyses | Oct 2016 | n/a | 3.0.5 |
-| [Downloadable search results,Spotlights served from new Blog server](https://www.ebi.ac.uk/metagenomics/search) | Dec 2016 | n/a | 3.1.0 |
+| [Downloadable search results,Spotlights served from new GitHub](https://www.ebi.ac.uk/metagenomics/search) | Dec 2016 | n/a | 3.1.0 |

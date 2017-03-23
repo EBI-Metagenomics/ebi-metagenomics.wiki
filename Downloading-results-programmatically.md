@@ -16,28 +16,28 @@ Values for the different domains are:
 | **Domain** | **Result file type** | **Description** | **Supported versions** |
 |:---------------|:-----------------|:-----------------|:-----------------|
 |sequences|ProcessedReads|Processed nucleotide reads|>=1.0|
-||ReadsWithPredictedCDS|Processed reads with pCDS|>=1.0|
-||ReadsWithMatches|Processed reads with annotation|>=1.0|
-||ReadsWithoutMatches|Processed reads without annotation|>=1.0|
-||PredictedCDS|All predicated CDS|<=2.0|
-||PredictedCDSWithAnnotation|Predicted CDS with annotation|>=3.0|
-||PredictedCDSWithoutAnnotation|Predicted CDS without annotation|>=1.0|
-||PredictedORFWithoutAnnotation|Predicted ORF without annotation|>=1.0|
-||ncRNA-tRNA-FASTA|Predicted tRNAs|>=3.0|
+| |ReadsWithPredictedCDS|Processed reads with pCDS|>=1.0|
+| |ReadsWithMatches|Processed reads with annotation|>=1.0|
+| |ReadsWithoutMatches|Processed reads without annotation|>=1.0|
+| |PredictedCDS|All predicated CDS|<=2.0|
+| |PredictedCDSWithAnnotation|Predicted CDS with annotation|>=3.0|
+| |PredictedCDSWithoutAnnotation|Predicted CDS without annotation|>=1.0|
+| |PredictedORFWithoutAnnotation|Predicted ORF without annotation|>=1.0|
+| |ncRNA-tRNA-FASTA|Predicted tRNAs|>=3.0|
 |--------|--------|--------|--------|
 |function|InterProScan|InterPro matches|>=1.0|
-||GOAnnotations|Complete GO annotation|>=1.0|
-||GOSlimAnnotations|GO slim annotation|>=1.0|
+| |GOAnnotations|Complete GO annotation|>=1.0|
+| |GOSlimAnnotations|GO slim annotation|>=1.0|
 |--------|--------|--------|--------|
 |taxonomy|5S-rRNA-FASTA|Reads encoding 5S rRNA|>=1.0|
-||16S-rRNA-FASTA|Reads encoding 16S rRNA|>=1.0|
-||23S-rRNA-FASTA|Reads encoding 23S rRNA|>=1.0|
-||OTU-TSV|OTUs, reads and taxonomic assignments in TSV format|>=1.0|
-||OTU-BIOM|OTUs, reads and taxonomic assignments|1.0|
-||OTU-table-HDF5-BIOM|OTUs, reads and taxonomic assignments in HDF5 format|>=1.0|
-||OTU-table-JSON-BIOM|OTUs, reads and taxonomic assignments in JSON format|>=1.0|
-||NewickTree|Phylogenetic tree|1.0|
-||NewickPrunedTree|Phylogenetic tree|>=2.0|
+| |16S-rRNA-FASTA|Reads encoding 16S rRNA|>=1.0|
+| |23S-rRNA-FASTA|Reads encoding 23S rRNA|>=1.0|
+| |OTU-TSV|OTUs, reads and taxonomic assignments in TSV format|>=1.0|
+| |OTU-BIOM|OTUs, reads and taxonomic assignments|1.0|
+| |OTU-table-HDF5-BIOM|OTUs, reads and taxonomic assignments in HDF5 format|>=1.0|
+| |OTU-table-JSON-BIOM|OTUs, reads and taxonomic assignments in JSON format|>=1.0|
+| |NewickTree|Phylogenetic tree|1.0|
+| |NewickPrunedTree|Phylogenetic tree|>=2.0|
 
 ## Implementation
 

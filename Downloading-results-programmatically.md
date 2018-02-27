@@ -7,11 +7,11 @@ This will only work for public projects at the moment.
 
 The tool iterates over all project samples and runs and builds the root URL to access results for each individual run. Make sure you set the right version number (you can get that information from the project page, https://www.ebi.ac.uk/metagenomics/).
 
-**URL template:**
+### URL template:
 
 `https://www.ebi.ac.uk/metagenomics/projects/{project_id}/samples/{sample_id}/runs/{run_id}/results/versions/{version_number}/{domain}/{result_file_type}`
 
-Values for the different domains are:
+### Values for the different domains are:
 
 | **Domain** | **Result file type**          | **Description**                                      | **Supported versions** |
 |:-----------|:------------------------------|:-----------------------------------------------------|:-----------------------|
@@ -43,11 +43,11 @@ Values for the different domains are:
 
 A Python implementation (release candidate) of the procedure, written in Python 2, can be found [here](https://raw.githubusercontent.com/ProteinsWebTeam/ebi-metagenomics/master/memi/memi-web/developers/python/mgportal_bulk_download.py). Current version 1.1.
 
-**How to run the program:**
+### How to run the program:
 
 `python mgportal_bulk_download.py -p {project-accession} -o {output-directory} -v {1.0,2.0,3.0} -t {InterProScan, GOAnnotations, GOSlimAnnotations, ProcessedReads, ReadsWithPredictedCDS, ReadsWithMatches, ReadsWithoutMatches, PredictedCDS, PredictedCDSWithoutAnnotation, PredictedORFWithoutAnnotation}`
 
-**usage instructions**:
+### Usage instructions:
 
 ```
 usage: mgportal_bulk_download.py [-h] -p PROJECT_ID -o OUTPUT_PATH -v VERSION
@@ -86,40 +86,34 @@ mandatory and optional arguments:
                                      Downloads all file types if not provided. 
 ```
 
-**Examples**
+### Examples:
 
-**1. Download all files types**
-
+1. Download all files types
 ```
 python mgportal_bulk_download.py -p ERP001736 -o /home/{username}/temp -v 2.0
 ```
 
-**2. Download all taxonomic results**
-
+2. Download all taxonomic results
 ```
 python mgportal_bulk_download.py -p ERP001736 -o /home/{username}/temp -v 2.0 -t AllTaxonomy
 ```
 
-**3. Download all functional results**
-
+3. Download all functional results
 ```
 python mgportal_bulk_download.py -p ERP001736 -o /home/{username}/temp -v 2.0 -t AllFunction
 ```
 
-**4. Download all sequence data**
-
+4. Download all sequence data
 ```
 python mgportal_bulk_download.py -p ERP001736 -o /home/{username}/temp -v 2.0 -t AllSequences
 ```
 
-**5. Download specific files type,e.g. the InterProScan annotation file**
-
+5. Download specific files type, e.g. the InterProScan annotation file
 ```shell
 python mgportal_bulk_download.py -p ERP001736 -o /home/{username}/temp -v 2.0 -t InterProScan
 ```
 
-**6. Download a set of files types**
-
+6. Download a set of files types
 ```shell
 python mgportal_bulk_download.py -p ERP001736 -o /home/{username}/temp -v 2.0 -t InterProScan,GOAnnotations,GOSlimAnnotations
 ```

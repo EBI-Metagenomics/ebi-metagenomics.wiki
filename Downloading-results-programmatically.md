@@ -1,5 +1,5 @@
 ## Intro
-The EBI Metagenomics group provides a Python script for project bulk downloads. 
+MGnify group provides a Python script for project bulk downloads that is now a part of [MG-toolkit](https://pypi.org/project/mg-toolkit/).
 
 This will only work for public projects at the moment.
 
@@ -9,7 +9,7 @@ The tool iterates over all project samples and runs and builds the root URL to a
 
 ### URL template:
 
-`https://www.ebi.ac.uk/metagenomics/projects/{project_id}/samples/{sample_id}/runs/{run_id}/results/versions/{version_number}/{domain}/{result_file_type}`
+`https://www.ebi.ac.uk/metagenomics/api/v1/studies/{studies_id}/pipelines/{pipeline_version}/file/{file_name}`
 
 ### Values for the different domains are:
 
@@ -41,79 +41,4 @@ The tool iterates over all project samples and runs and builds the root URL to a
 
 ## Implementation
 
-A Python implementation (release candidate) of the procedure, written in Python 2, can be found [here](https://raw.githubusercontent.com/ProteinsWebTeam/ebi-metagenomics/master/memi/memi-web/developers/python/mgportal_bulk_download.py). Current version 1.1.
-
-### How to run the program:
-
-`python mgportal_bulk_download.py -p {project-accession} -o {output-directory} -v {1.0,2.0,3.0} -t {InterProScan, GOAnnotations, GOSlimAnnotations, ProcessedReads, ReadsWithPredictedCDS, ReadsWithMatches, ReadsWithoutMatches, PredictedCDS, PredictedCDSWithoutAnnotation, PredictedORFWithoutAnnotation}`
-
-### Usage instructions:
-
-```
-usage: mgportal_bulk_download.py [-h] -p PROJECT_ID -o OUTPUT_PATH -v VERSION
-                                 [-t FILE_TYPE]
-
-MGPortal bulk download tool.
-
-mandatory and optional arguments:
--h, --help                           show this help message and exit
--p,--project_id                      Project accession (e.g. ERP001736, SRP000319)
-                                     from a project which is publicly available
-                                     on the EBI Metagenomics website
-                                     (https://www.ebi.ac.uk/metagenomics/projects).
-                                     **MANDATORY**
--o,--output_path                     Location of the output directory,
-                                     where the downloadable files get stored.
-                                     **MANDATORY**
--v,--version                         Version of the pipeline used to
-                                     generate the results.
-                                     **MANDATORY**
--t,--file_type                       Supported file types are:
-                                     AllFunction, AllTaxonomy, AllSequences
-                                     OR a comma-separated list of
-                                     supported file types:
-                                     ProcessedReads, ReadsWithPredictedCDS,
-                                     ReadsWithMatches, ReadsWithoutMatches,
-                                     PredictedCDS, PredictedCDSWithoutAnnotation,
-                                     PredictedORFWithoutAnnotation, ncRNA-tRNA-FASTA
-                                     PredictedCDSWithAnnotation, InterProScan,
-                                     GOAnnotations, GOSlimAnnotations, 5S-rRNA-FASTA,
-                                     16S-rRNA-FASTA, 23S-rRNA-FASTA,
-                                     OTU-TSV, OTU-BIOM, OTU-table-HDF5-BIOM,
-                                     OTU-table-JSON-BIOM, NewickTree,
-                                     NewickPrunedTree OR a single file type.
-                                     **OPTIONAL**
-                                     Downloads all file types if not provided. 
-```
-
-### Examples:
-
-1. Download all files types
-```
-python mgportal_bulk_download.py -p ERP001736 -o /home/{username}/temp -v 2.0
-```
-
-2. Download all taxonomic results
-```
-python mgportal_bulk_download.py -p ERP001736 -o /home/{username}/temp -v 2.0 -t AllTaxonomy
-```
-
-3. Download all functional results
-```
-python mgportal_bulk_download.py -p ERP001736 -o /home/{username}/temp -v 2.0 -t AllFunction
-```
-
-4. Download all sequence data
-```
-python mgportal_bulk_download.py -p ERP001736 -o /home/{username}/temp -v 2.0 -t AllSequences
-```
-
-5. Download specific files type, e.g. the InterProScan annotation file
-```shell
-python mgportal_bulk_download.py -p ERP001736 -o /home/{username}/temp -v 2.0 -t InterProScan
-```
-
-6. Download a set of files types
-```shell
-python mgportal_bulk_download.py -p ERP001736 -o /home/{username}/temp -v 2.0 -t InterProScan,GOAnnotations,GOSlimAnnotations
-```
+Bulk download script was migrated to [MG-toolkit](https://pypi.org/project/mg-toolkit/) to simplify installation process on Python 3.4+. Source code can be found [here](https://github.com/EBI-Metagenomics/emg-toolkit/blob/master/mg_toolkit/bulk_download.py).

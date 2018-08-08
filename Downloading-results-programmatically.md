@@ -9,7 +9,9 @@ The tool iterates over all project samples and runs and builds the root URL to a
 
 ### URL template:
 
-`https://www.ebi.ac.uk/metagenomics/api/v1/studies/{studies_id}/pipelines/{pipeline_version}/file/{file_name}`
+```
+https://www.ebi.ac.uk/metagenomics/api/v1/studies/{studies_id}/pipelines/{pipeline_version}/file/{file_name}
+```
 
 ### Values for the different domains are:
 

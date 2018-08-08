@@ -1,5 +1,5 @@
 ## Intro
-**MGnify group provides a Python script for project bulk downloads that is now a part of [MG-toolkit](https://pypi.org/project/mg-toolkit/).**
+**MGnify provides a Python script for project bulk downloads that is now a part of [MG-toolkit](https://pypi.org/project/mg-toolkit/).**
 
 This will only work for public projects at the moment.
 
